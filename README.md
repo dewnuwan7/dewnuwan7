@@ -1,6 +1,6 @@
 <!-- Local header asset: keep the assets/ folder in this repository -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Yushan Jayaweera — Cloud and DevOps Engineer" />
+  <img src="./assets/cover.png" width="100%" alt="Yushan Jayaweera — Cloud and DevOps Engineer" />
 </p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1100&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=45&amp;lines=Cloud+Infrastructure;CI%2FCD+Automation;Kubernetes+%7C+Azure+%7C+DevOps" alt="Cloud infrastructure, CI/CD automation, Kubernetes, Azure and DevOps" />
 </p><p align="center">
